@@ -44,11 +44,16 @@ OVarnishX is an offline, read-only Varnish Cache configuration auditor that pars
 
 ## 🚀 Usage
 
-
 ```bash
-./OVarnishX --scan -f sarif -o varnish.sarif
-./OVarnishX --vcl /etc/varnish/default.vcl --service /etc/systemd/system/varnish.service
-./OVarnishX -r /mnt/image --fail-on high --json
+./OVarnishX -c /etc/varnish/default.vcl
+./OVarnishX -c default.vcl -c /etc/default/varnish
+./OVarnishX --root /mnt/image
+./OVarnishX --scan
+./OVarnishX --root /mnt/img --sarif -o ovarnishx.sarif --min-severity medium --fail-on high
+./OVarnishX -c default.vcl --varnish-version 6.0.13
+./OVarnishX --list-rules --format md
+./OVarnishX --explain OVX-050
+./OVarnishX --template vcl > default-hardened.vcl
 ./OVarnishX --demo
 ./OVarnishX --help
 ```
