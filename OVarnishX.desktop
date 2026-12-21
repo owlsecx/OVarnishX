@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OVarnishX
+Comment=Varnish Cache VCL / varnishd / Hitch configuration hardening auditor
+Exec=OVarnishX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OWeb;
+Keywords=OVarnishX;owlsec;security;varnish;vcl;varnishd;cache;purge;cache-poisoning;esi;hitch;tls;
+StartupNotify=true
